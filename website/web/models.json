@@ -8438,15 +8438,22 @@
      "cells": {
       "android_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "ios_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
         "status": "untested"
@@ -8454,7 +8461,9 @@
       },
       "macos_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
         "status": "untested"
@@ -8462,7 +8471,9 @@
       },
       "windows_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
         "status": "untested"
@@ -8470,15 +8481,22 @@
       },
       "linux_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "linux_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "broken",
+        "note": "On GPU it answers in unrelated text (Linux Intel ADL GT2 and RTX 3050, vivo Adreno 616); the CPU and the dynamic-wi8 build are right.",
+        "issue": "https://github.com/DenisovAV/flutter_edge_ai/issues/865"
        },
        "cpu": {
         "status": "untested"
@@ -8503,7 +8521,10 @@
         "status": "untested"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "ios_arm64": {
@@ -8532,10 +8553,16 @@
       },
       "linux_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "linux_arm64": {
@@ -8562,10 +8589,16 @@
      "cells": {
       "android_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "ios_arm64": {
@@ -8594,10 +8627,16 @@
       },
       "linux_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "linux_arm64": {
@@ -8636,10 +8675,16 @@
      "cells": {
       "android_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "ios_arm64": {
@@ -8668,10 +8713,16 @@
       },
       "linux_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "linux_arm64": {
@@ -8698,10 +8749,16 @@
      "cells": {
       "android_arm64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_android_arm64_vivo-1933-sdm712-adreno-616-android-11.json",
+        "note": "vivo 1933 SDM712 Adreno 616 Android 11, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "ios_arm64": {
@@ -8730,10 +8787,16 @@
       },
       "linux_x64": {
        "gpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        },
        "cpu": {
-        "status": "untested"
+        "status": "verified",
+        "source": "evidence/2026-11-29_linux_x64_linux-x64-i5-12450h-rtx-3050-laptop-intel-adl-gt2.json",
+        "note": "Linux x64 i5-12450H, RTX 3050 Laptop + Intel ADL GT2, 2026-11-29, flutter_edge_ai_litertlm 1.22.1",
+        "log": "https://gist.github.com/samarthsinh2660/cc3aaab53c9973d55c153d20161a2854"
        }
       },
       "linux_arm64": {
