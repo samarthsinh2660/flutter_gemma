@@ -274,6 +274,29 @@ A blank cell is a combination that does not exist: a build compiled for one NPU 
 - Documented: the Models page ([at 0c626b2](https://github.com/DenisovAV/flutter_edge_ai/blob/0c626b2995555fdd76e920b2a51697215c80976b/website/content/docs/models.md#L262)).
 - Withheld: The catalog offers the dynamic INT4 build. This file failed to load from flutter_edge_ai_litertlm 1.7.0 until the repo replaced its tokenizer on 2026-10-13; the bytes pinned here are the replacement, which loads on macOS (litertlm 1.15.0) and has not been run elsewhere. A copy downloaded before 2026-10-13 still fails. [Issue](https://github.com/DenisovAV/flutter_edge_ai/issues/659).
 
+<a id="qwen3.5-0.8b"></a>
+
+### Qwen3.5 0.8B
+
+`qwen3.5-0.8b` · apache-2.0 · [Hugging Face](https://huggingface.co/litert-community/Qwen3.5-0.8B)
+
+| Build | Android | iOS | macOS | Windows x64 | Linux x64 | Linux arm64 | Web |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| [mixed48-h1024](https://huggingface.co/litert-community/Qwen3.5-0.8B/blob/7c656dc9e84b135df6b702e54fbe14a05c67abb8/Qwen3.5-0.8B_mixed48_h1024.litertlm)<br>487&nbsp;MB | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ |  |
+| [dynamic-wi8](https://huggingface.co/litert-community/Qwen3.5-0.8B/blob/7c656dc9e84b135df6b702e54fbe14a05c67abb8/Qwen3.5-0.8B_dynamic_wi8_afp32.litertlm)<br>791&nbsp;MB | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ |  |
+| [vl-int8](https://huggingface.co/litert-community/Qwen3.5-0.8B/blob/7c656dc9e84b135df6b702e54fbe14a05c67abb8/Qwen3.5-0.8B-VL_int8.litertlm)<br>1.30&nbsp;GB | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ |  |
+
+<a id="qwen3.5-2b"></a>
+
+### Qwen3.5 2B
+
+`qwen3.5-2b` · apache-2.0 · [Hugging Face](https://huggingface.co/litert-community/Qwen3.5-2B)
+
+| Build | Android | iOS | macOS | Windows x64 | Linux x64 | Linux arm64 | Web |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| [int8](https://huggingface.co/litert-community/Qwen3.5-2B/blob/ab919e9d348ec29deb9b5c3c9c559dd50a3a147d/Qwen3.5-2B_int8.litertlm)<br>2.12&nbsp;GB | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ |  |
+| [vl-int8](https://huggingface.co/litert-community/Qwen3.5-2B/blob/ab919e9d348ec29deb9b5c3c9c559dd50a3a147d/Qwen3.5-2B-VL_int8.litertlm)<br>3.15&nbsp;GB | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ | GPU&nbsp;⚪ CPU&nbsp;⚪ |  |
+
 <a id="smollm3-3b"></a>
 
 ### SmolLM3 3B
